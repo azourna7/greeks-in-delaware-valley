@@ -80,8 +80,47 @@
     footer.className = "site-footer";
     footer.innerHTML =
       '<div class="footer-inner">' +
-      "<div><strong>Greeks in Delaware Valley</strong><br>Connecting Greeks in the Delaware Valley · <span lang=\"el\">Φέρνουμε κοντά τους Έλληνες της Delaware Valley</span></div>" +
-      '<div><a href="contact.html">Contact / Επικοινωνία</a></div>' +
+      "<div><strong>Greeks in Delaware Valley</strong><p>Connecting Greeks in the Delaware Valley<br><span lang=\"el\">Φέρνουμε κοντά τους Έλληνες της Delaware Valley</span></p></div>" +
+      '<div><div class="footer-title">Directory / Κατάλογος</div><ul>' +
+      '<li><a href="churches.html">Churches / <span lang="el">Ενορίες</span></a></li>' +
+      '<li><a href="clubs.html">Clubs / <span lang="el">Σύλλογοι</span></a></li>' +
+      '<li><a href="schools.html">Schools / <span lang="el">Σχολεία</span></a></li>' +
+      '<li><a href="professionals.html">Professionals / <span lang="el">Επαγγελματίες</span></a></li></ul></div>' +
+      '<div><div class="footer-title">More / Περισσότερα</div><ul>' +
+      '<li><a href="calendar.html">Calendar / <span lang="el">Ημερολόγιο</span></a></li>' +
+      '<li><a href="newsletter.html">Newsletter</a></li>' +
+      '<li><a href="kids.html">Kids / <span lang="el">Παιδιά</span></a></li>' +
+      '<li><a href="contact.html">Contact / <span lang="el">Επικοινωνία</span></a></li></ul></div>' +
       "</div>";
+  }
+
+  // Search box on directory pages: hides entries that don't match.
+  var filter = document.getElementById("filter");
+  if (filter) {
+    var norm = function (t) {
+      return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    };
+    filter.addEventListener("input", function () {
+      var q = norm(filter.value.trim()), shown = 0;
+      document.querySelectorAll("main .entry").forEach(function (e) {
+        var items = e.querySelectorAll("ul.plain > li");
+        if (items.length) {
+          var any = false;
+          items.forEach(function (li) {
+            var ok = !q || norm(li.textContent).indexOf(q) > -1 || norm(e.querySelector("h3") ? e.querySelector("h3").textContent : "").indexOf(q) > -1;
+            li.hidden = !ok; if (ok) any = true;
+          });
+          e.hidden = !any; if (any) shown++;
+        } else {
+          var ok = !q || norm(e.textContent).indexOf(q) > -1;
+          e.hidden = !ok; if (ok) shown++;
+        }
+      });
+      document.querySelectorAll("main .group, main .box").forEach(function (g) {
+        g.hidden = !!q && !g.querySelector(".entry:not([hidden])");
+      });
+      var none = document.getElementById("no-results");
+      if (none) none.hidden = shown > 0;
+    });
   }
 })();

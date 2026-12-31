@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Clubs - Societies / Λέσχες - Σύλλογοι – Greeks in Delaware Valley</title>
 <meta name="description" content="Greek societies and organizations of the Delaware Valley: regional societies, AHEPA, culture, professionals and students.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body data-page="clubs">
@@ -13,6 +16,11 @@
 <h1 class="page-title">Clubs - Societies / Λέσχες - Σύλλογοι</h1>
 <div class="page-banner"><img src="images/clubs-banner.jpg" width="1600" height="560" alt="A dinner dance under lights, an ancient theater with the drama masks, and a village square with a festive table"></div>
 <h2 class="subtitle"><span>Greek societies and organizations of the Delaware Valley</span><span lang="el">Ελληνικοί σύλλογοι και οργανώσεις της Delaware Valley</span></h2>
+<div class="toolbar">
+  <nav class="chips" aria-label="Sections"><a href="#regional">Regional <small>20</small></a><a href="#ahepa">AHEPA</a><a href="#culture">Culture &amp; Professionals</a><a href="#students">Students</a></nav>
+  <input id="filter" type="search" placeholder="Search / Αναζήτηση" aria-label="Search societies / Αναζήτηση συλλόγου">
+</div>
+<p id="no-results" class="note" hidden>No results / Δεν βρέθηκε τίποτα</p>
 <div class="box">
 <div class="entry bi">
   <div><p>Most of our societies are members of the <strong>Federation of Hellenic American Societies of Philadelphia</strong>, which organizes the Greek Independence Day Parade every spring.</p>
@@ -31,8 +39,8 @@
 <p class="links"><a href="https://phillygreekparade.com/" target="_blank" rel="noopener">Ιστοσελίδα</a> · <a href="https://www.facebook.com/philadelphiagreekparade" target="_blank" rel="noopener">Facebook</a></p></div>
 </div>
 </div>
+<section class="group" id="regional">
 <h2 class="section-title">REGIONAL SOCIETIES / ΤΟΠΙΚΟΙ ΣΥΛΛΟΓΟΙ</h2>
-<section>
 <div class="entry bi">
   <div><h3>Pontian Society "Akritai" of Philadelphia</h3><p>Active since 1939. Junior and adult dance troupes in traditional costume; annual dinner dance in late November; Pontian Genocide remembrance in May.</p><p class="links"><a href="https://www.facebook.com/PontosPhilly" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/akritaiofphilly/" target="_blank" rel="noopener">Instagram</a></p></div>
   <div lang="el"><h3>Σύλλογος Ποντίων Φιλαδέλφειας «Ακρίται»</h3><p>Από το 1939. Χορευτικά για παιδιά και ενήλικες με παραδοσιακές στολές, ετήσιος χορός τέλη Νοεμβρίου, μνήμη της Γενοκτονίας των Ποντίων τον Μάιο.</p><p class="links"><a href="https://www.facebook.com/PontosPhilly" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/akritaiofphilly/" target="_blank" rel="noopener">Instagram</a></p></div>
@@ -114,8 +122,8 @@
   <div lang="el"><h3>Μικρασιατικός Σύλλογος</h3></div>
 </div>
 </section>
+<section class="group" id="ahepa">
 <h2 class="section-title">AHEPA / ΑΧΕΠΑ</h2>
-<section>
 <div class="entry bi">
   <div><h3>AHEPA District 4 (Pennsylvania)</h3>
 <p class="links"><a href="https://ahepad4.org" target="_blank" rel="noopener">Site</a></p>
@@ -137,8 +145,8 @@
 <p>Upper Darby</p></div>
 </div>
 </section>
+<section class="group" id="culture">
 <h2 class="section-title">CULTURE &amp; PROFESSIONALS / ΠΟΛΙΤΙΣΜΟΣ ΚΑΙ ΕΠΑΓΓΕΛΜΑΤΙΕΣ</h2>
-<section>
 <div class="entry bi">
   <div><h3>Greek American Heritage Society of Philadelphia</h3><p>Volunteer nonprofit that preserves and promotes the Greek-American experience in Philadelphia and the Delaware Valley.</p><p>PO Box 42015, Philadelphia, PA 19101</p><p class="links"><a href="https://gahsp.org/" target="_blank" rel="noopener">Site</a> · <a href="https://www.facebook.com/gahsp.org" target="_blank" rel="noopener">Facebook</a></p></div>
   <div lang="el"><h3>Εταιρεία Ελληνοαμερικανικής Κληρονομιάς Φιλαδέλφειας</h3><p>Εθελοντικός οργανισμός που διασώζει και προβάλλει την ιστορία των Ελληνοαμερικανών της περιοχής.</p><p>PO Box 42015, Philadelphia, PA 19101</p><p class="links"><a href="https://gahsp.org/" target="_blank" rel="noopener">Ιστοσελίδα</a> · <a href="https://www.facebook.com/gahsp.org" target="_blank" rel="noopener">Facebook</a></p></div>
@@ -168,8 +176,8 @@
   <div lang="el"><h3>Βετεράνοι, Παράρτημα «Ελευθερία»</h3><p>PO Box 1045, Havertown, PA 19083</p></div>
 </div>
 </section>
+<section class="group" id="students">
 <h2 class="section-title">STUDENTS / ΦΟΙΤΗΤΕΣ</h2>
-<section>
 <div class="entry">
 <ul class="plain">
   <li><strong>Hellenic Student Association of Philadelphia</strong></li>
