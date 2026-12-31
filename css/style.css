@@ -10,7 +10,7 @@
   --white: #ffffff;
   --radius: 10px;
   --max: 1100px;
-  --serif: Georgia, "Times New Roman", "Noto Serif", serif;
+  --serif: var(--sans); /* one font everywhere */
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
 }
 
