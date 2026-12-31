@@ -191,3 +191,14 @@ ul.plain li:last-child { border-bottom: 0; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 .empty { grid-column: 1 / -1; color: var(--muted); font-size: .95rem; margin: 0; padding: 12px 16px; border: 1px dashed var(--line); border-radius: var(--radius); }
 .badge-el { display: inline-block; background: var(--sky); color: var(--blue-dark); font-weight: 600; font-size: .85rem; padding: 3px 10px; border-radius: 99px; }
+.cal-list { display: grid; gap: 10px; }
+.cal-row { display: grid; grid-template-columns: 64px 1fr; gap: 14px; align-items: start; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 16px; border-left: 4px solid var(--blue); }
+.cal-row h3 { margin: 0; }
+.cal-row p { margin: 2px 0; }
+.cal-date { text-align: center; line-height: 1.15; color: var(--muted); font-size: .8rem; }
+.cal-date b { display: block; font-size: 1.6rem; color: var(--blue-dark); font-weight: 800; }
+.cal-date span { display: block; }
+.cal-kind { color: var(--muted); font-size: .85rem; }
+.cal-national { border-left-color: var(--red); }
+.cal-name { border-left-color: #7aa6d8; }
+.cal-community { border-left-color: #d6a030; }
