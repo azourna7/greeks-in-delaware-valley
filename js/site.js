@@ -98,7 +98,7 @@
   var filter = document.getElementById("filter");
   if (filter) {
     var norm = function (t) {
-      return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+      return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ς/g, "σ");
     };
     filter.addEventListener("input", function () {
       var q = norm(filter.value.trim()), shown = 0;
