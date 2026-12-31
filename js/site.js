@@ -20,6 +20,7 @@
       { page: "restaurants", href: "professionals.html#restaurants", label: "Restaurants", el: "Εστιατόρια" },
       { page: "groceries", href: "professionals.html#groceries", label: "Groceries & Bakeries", el: "Παντοπωλεία & Φούρνοι" },
       { page: "salons", href: "professionals.html#salons", label: "Hair Salons", el: "Κομμωτήρια" },
+      { page: "auto", href: "professionals.html#auto", label: "Car Dealers & Auto Repair", el: "Αυτοκίνητα & Συνεργεία" },
       { page: "events", href: "professionals.html#events", label: "Events", el: "Εκδηλώσεις" },
       { page: "others", href: "professionals.html#others", label: "Others", el: "Άλλοι" }
     ] },
