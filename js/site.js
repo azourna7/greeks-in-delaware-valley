@@ -10,18 +10,17 @@
     { page: "clubs", href: "clubs.html", label: "Clubs" },
     { page: "schools", href: "schools.html", label: "Schools" },
     { page: "professionals", href: "professionals.html", label: "Professionals", sub: [
-      { page: "medical", href: "medical.html", label: "Medical", el: "Υγεία" },
-      { page: "law", href: "law.html", label: "Law", el: "Νομικοί" },
-      { page: "accountants", href: "accountants.html", label: "Accountants", el: "Λογιστές" },
-      { page: "technicians", href: "technicians.html", label: "Technicians", el: "Τεχνίτες" },
-      { page: "real-estate", href: "real-estate.html", label: "Real Estate", el: "Μεσίτες" },
-      { page: "restaurants", href: "restaurants.html", label: "Restaurants", el: "Εστιατόρια" },
-      { page: "others", href: "others.html", label: "Others", el: "Άλλοι" }
+      { page: "medical", href: "professionals.html#medical", label: "Medical", el: "Υγεία" },
+      { page: "law", href: "professionals.html#law", label: "Law", el: "Νομικοί" },
+      { page: "accountants", href: "professionals.html#accountants", label: "Accountants", el: "Λογιστές" },
+      { page: "technicians", href: "professionals.html#technicians", label: "Technicians", el: "Τεχνίτες" },
+      { page: "real-estate", href: "professionals.html#real-estate", label: "Real Estate", el: "Μεσίτες" },
+      { page: "restaurants", href: "professionals.html#restaurants", label: "Restaurants", el: "Εστιατόρια" },
+      { page: "others", href: "professionals.html#others", label: "Others", el: "Άλλοι" }
     ] },
     { page: "newsletter", href: "newsletter.html", label: "Newsletter" },
     { page: "more", label: "More...", sub: [
       { page: "calendar", href: "calendar.html", label: "Calendar", el: "Ημερολόγιο" },
-      { page: "kids", href: "kids.html", label: "Kids", el: "Παιδιά" },
       { page: "about", href: "about.html", label: "About", el: "Σχετικά" },
       { page: "contact", href: "contact.html", label: "Contact", el: "Επικοινωνία" }
     ] }
@@ -89,7 +88,6 @@
       '<div><div class="footer-title">More / Περισσότερα</div><ul>' +
       '<li><a href="calendar.html">Calendar / <span lang="el">Ημερολόγιο</span></a></li>' +
       '<li><a href="newsletter.html">Newsletter</a></li>' +
-      '<li><a href="kids.html">Kids / <span lang="el">Παιδιά</span></a></li>' +
       '<li><a href="contact.html">Contact / <span lang="el">Επικοινωνία</span></a></li></ul></div>' +
       "</div>";
   }
