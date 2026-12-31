@@ -21,6 +21,7 @@
       { page: "groceries", href: "professionals.html#groceries", label: "Groceries & Bakeries", el: "Παντοπωλεία & Φούρνοι" },
       { page: "salons", href: "professionals.html#salons", label: "Hair Salons", el: "Κομμωτήρια" },
       { page: "auto", href: "professionals.html#auto", label: "Car Dealers & Auto Repair", el: "Αυτοκίνητα & Συνεργεία" },
+      { page: "cleaning", href: "professionals.html#cleaning", label: "Cleaning Services", el: "Συνεργεία καθαρισμού" },
       { page: "events", href: "professionals.html#events", label: "Events", el: "Εκδηλώσεις" },
       { page: "others", href: "professionals.html#others", label: "Others", el: "Άλλοι" }
     ] },
