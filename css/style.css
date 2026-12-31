@@ -155,3 +155,6 @@ ul.plain { list-style: none; padding: 0; margin: 8px 0; }
 ul.plain li { padding: 6px 0; }
 .entry h3 small { font-weight: normal; color: var(--muted); }
 .box .entry { border-bottom: 0; padding: 0; }
+/* keep the footer at the bottom on short pages */
+body { display: flex; flex-direction: column; min-height: 100vh; }
+main { flex: 1 0 auto; width: 100%; }
