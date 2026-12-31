@@ -11,11 +11,15 @@
     { page: "schools", href: "schools.html", label: "Schools" },
     { page: "professionals", href: "professionals.html", label: "Professionals", sub: [
       { page: "medical", href: "professionals.html#medical", label: "Medical", el: "Υγεία" },
+      { page: "dentists", href: "professionals.html#dentists", label: "Dentists & Pharmacies", el: "Οδοντίατροι & Φαρμακεία" },
       { page: "law", href: "professionals.html#law", label: "Law", el: "Νομικοί" },
       { page: "accountants", href: "professionals.html#accountants", label: "Accountants", el: "Λογιστές" },
+      { page: "insurance", href: "professionals.html#insurance", label: "Insurance & Financial", el: "Ασφάλειες" },
       { page: "technicians", href: "professionals.html#technicians", label: "Technicians", el: "Τεχνίτες" },
       { page: "real-estate", href: "professionals.html#real-estate", label: "Real Estate", el: "Μεσίτες" },
       { page: "restaurants", href: "professionals.html#restaurants", label: "Restaurants", el: "Εστιατόρια" },
+      { page: "groceries", href: "professionals.html#groceries", label: "Groceries & Bakeries", el: "Παντοπωλεία & Φούρνοι" },
+      { page: "events", href: "professionals.html#events", label: "Events", el: "Εκδηλώσεις" },
       { page: "others", href: "professionals.html#others", label: "Others", el: "Άλλοι" }
     ] },
     { page: "newsletter", href: "newsletter.html", label: "Newsletter" },
