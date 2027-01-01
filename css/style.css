@@ -295,3 +295,4 @@ details.more[open] > summary { display: none; }
 .masthead ~ .nl-contact .section-title { color: var(--white); }
 .masthead ~ .nl-contact .box { background: rgba(255,255,255,.08); color: var(--white); }
 .masthead ~ .nl-contact a { color: #ffd98a; font-weight: 700; }
+.masthead ~ .group > .section-title { margin-top: 0; }
