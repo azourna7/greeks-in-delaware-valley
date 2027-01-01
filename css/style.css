@@ -341,7 +341,8 @@ details.more[open] > summary { display: none; }
 .page-banner.photo img { display: block; width: 100%; height: auto; aspect-ratio: 1600 / 560; object-fit: cover; }
 .page-banner.photo-church { margin-bottom: 26px; }
 .page-banner.photo-church img { aspect-ratio: 1920 / 711; }
-.photo-clubs img, .tile-clubs img { object-position: 50% 62%; }
+.page-banner.photo-clubs { margin-bottom: 26px; }
+.page-banner.photo-clubs img { aspect-ratio: 1920 / 704; }
 .photo-credit { font-size: .85rem; color: var(--muted); margin: 0 2px 22px; }
 
 /* Diners on the History page */
