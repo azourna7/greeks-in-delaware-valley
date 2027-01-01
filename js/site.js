@@ -131,3 +131,21 @@
     });
   }
 })();
+
+/* Category links: stop below the sticky category bar, so it never covers the listings */
+(function () {
+  var bar = document.querySelector('.toolbar');
+  if (!bar) return;
+  function fit() {
+    var cs = getComputedStyle(bar);
+    document.documentElement.style.scrollPaddingTop =
+      cs.position === 'sticky' ? (parseFloat(cs.top) || 0) + bar.offsetHeight + 12 + 'px' : '';
+  }
+  function toHash() {
+    var id = location.hash.slice(1), el = id && document.getElementById(id);
+    if (el) el.scrollIntoView();
+  }
+  fit();
+  window.addEventListener('resize', fit);
+  window.addEventListener('load', function () { fit(); toHash(); });
+})();
