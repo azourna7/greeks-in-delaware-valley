@@ -322,3 +322,10 @@ details.more[open] > summary { display: none; }
 .book .meta { color: var(--muted); font-size: .92rem; margin: 2px 0 6px; }
 .sources { padding-left: 20px; color: var(--muted); font-size: .95rem; }
 .sources li { margin: 4px 0; }
+.left-stack { display: flex; flex-direction: column; gap: 14px; }
+.left-stack .tile { flex: 1; }
+.left-stack .mini { display: flex; flex-direction: column; gap: 4px; text-decoration: none; color: var(--text); border: 1px dashed var(--blue); border-radius: var(--radius); padding: 14px 18px; background: var(--white); }
+.left-stack .mini:hover { background: var(--sky); color: var(--text); }
+.left-stack .mini strong { color: var(--blue-dark); font-size: 1.15rem; font-weight: 800; }
+.left-stack .mini strong span { color: var(--red); }
+.left-stack .mini > span { color: var(--muted); font-size: .95rem; }
