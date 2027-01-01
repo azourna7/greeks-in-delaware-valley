@@ -339,6 +339,6 @@ details.more[open] > summary { display: none; }
 /* Photo banners (churches, clubs) */
 .page-banner.photo { margin-bottom: 6px; }
 .page-banner.photo img { display: block; width: 100%; height: auto; aspect-ratio: 1600 / 560; object-fit: cover; }
-.photo-church img, .tile-churches img { object-position: 50% 30%; }
+.photo-church img, .tile-churches img { object-position: 50% 42%; }
 .photo-clubs img, .tile-clubs img { object-position: 50% 62%; }
 .photo-credit { font-size: .85rem; color: var(--muted); margin: 0 2px 22px; }
