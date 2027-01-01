@@ -300,7 +300,7 @@ details.more[open] > summary { display: none; }
 .bi > .box[lang="el"] { border-left: 0; padding-left: 26px; }
 .nl-bird { max-width: 420px; }
 /* home: schools left, three small cards right */
-.side-stack { display: grid; grid-template-rows: repeat(2, minmax(0,1fr)); gap: 14px; }
+.side-stack { display: grid; grid-template-rows: repeat(3, minmax(0,1fr)); gap: 14px; }
 .side-stack .mini { display: flex; flex-direction: column; justify-content: center; gap: 4px; text-decoration: none; color: var(--text); border: 1px dashed var(--blue); border-radius: var(--radius); padding: 14px 18px; background: var(--white); }
 .side-stack .mini:hover { background: var(--sky); color: var(--text); }
 .side-stack .mini strong { color: var(--blue-dark); font-size: 1.15rem; font-weight: 800; }
