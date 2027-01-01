@@ -298,3 +298,4 @@ details.more[open] > summary { display: none; }
 .masthead ~ .group > .section-title { margin-top: 0; }
 @media (max-width: 760px) { .bi > .box[lang="el"] { padding-left: 26px; } }
 .bi > .box[lang="el"] { border-left: 0; padding-left: 26px; }
+.nl-bird { max-width: 420px; }
