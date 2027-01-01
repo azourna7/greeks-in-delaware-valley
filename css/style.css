@@ -343,3 +343,7 @@ details.more[open] > summary { display: none; }
 .tile-churches img { object-position: 50% 43%; }
 .photo-clubs img, .tile-clubs img { object-position: 50% 62%; }
 .photo-credit { font-size: .85rem; color: var(--muted); margin: 0 2px 22px; }
+
+/* Diners on the History page */
+.diners { margin-top: 18px; }
+.diners .meta { color: var(--muted); font-size: .95rem; margin: 2px 0 6px; }
