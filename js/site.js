@@ -28,6 +28,7 @@
     { page: "newsletter", href: "newsletter.html", label: "Newsletter" },
     { page: "more", label: "More...", sub: [
       { page: "calendar", href: "calendar.html", label: "Calendar", el: "Ημερολόγιο" },
+      { page: "history", href: "history.html", label: "History", el: "Ιστορία" },
       { page: "about", href: "about.html", label: "About", el: "Σχετικά" },
       { page: "contact", href: "contact.html", label: "Contact", el: "Επικοινωνία" }
     ] }
@@ -95,6 +96,7 @@
       '<div><div class="footer-title">More / Περισσότερα</div><ul>' +
       '<li><a href="calendar.html">Calendar / <span lang="el">Ημερολόγιο</span></a></li>' +
       '<li><a href="newsletter.html">Newsletter</a></li>' +
+      '<li><a href="history.html">History / <span lang="el">Ιστορία</span></a></li>' +
       '<li><a href="contact.html">Contact / <span lang="el">Επικοινωνία</span></a></li></ul></div>' +
       "</div>";
   }
