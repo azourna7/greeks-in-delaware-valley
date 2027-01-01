@@ -249,7 +249,7 @@ ul.plain li:last-child { border-bottom: 0; }
 .nl-figure figcaption { display: grid; gap: 6px; font-size: .95rem; color: var(--muted); margin-top: 10px; }
 .nl-figure figcaption span[lang="el"] { color: var(--text); font-weight: 600; }
 .kids-sub { color: var(--blue); margin: 10px 0 0; }
-.kids-print { display: grid; grid-template-columns: 180px minmax(0,1fr); gap: 22px; align-items: center; background: var(--sky); border-radius: var(--radius); padding: 18px 22px; margin: 18px 0 28px; }
+.kids-print { display: grid; grid-template-columns: 240px minmax(0,1fr); gap: 22px; align-items: center; background: var(--sky); border-radius: var(--radius); padding: 18px 22px; margin: 18px 0 28px; }
 .kids-print img, .kidlevel img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: 8px; background: var(--white); }
 .kidlevels { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
 .kidlevel { border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; background: var(--white); display: flex; flex-direction: column; gap: 8px; }
