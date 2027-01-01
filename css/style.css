@@ -299,3 +299,11 @@ details.more[open] > summary { display: none; }
 @media (max-width: 760px) { .bi > .box[lang="el"] { padding-left: 26px; } }
 .bi > .box[lang="el"] { border-left: 0; padding-left: 26px; }
 .nl-bird { max-width: 420px; }
+/* home: schools left, three small cards right */
+.side-stack { display: grid; grid-template-rows: repeat(3, minmax(0,1fr)); gap: 14px; }
+.side-stack .mini { display: flex; flex-direction: column; justify-content: center; gap: 4px; text-decoration: none; color: var(--text); border: 1px dashed var(--blue); border-radius: var(--radius); padding: 14px 18px; background: var(--white); }
+.side-stack .mini:hover { background: var(--sky); color: var(--text); }
+.side-stack .mini strong { color: var(--blue-dark); font-size: 1.15rem; font-weight: 800; }
+.side-stack .mini strong span { color: var(--red); }
+.side-stack .mini > span { color: var(--muted); font-size: .95rem; }
+.masthead ~ #recipe .box { text-align: left; } .box ul, .box ol { padding-left: 22px; margin: 6px 0 12px; } .box li { margin: 4px 0; }
