@@ -348,3 +348,5 @@ details.more[open] > summary { display: none; }
 /* Diners on the History page */
 .diners { margin-top: 18px; }
 .diners .meta { color: var(--muted); font-size: .95rem; margin: 2px 0 6px; }
+.page-banner.photo-schools { margin-bottom: 26px; }
+.page-banner.photo-schools img { aspect-ratio: 1920 / 640; }
