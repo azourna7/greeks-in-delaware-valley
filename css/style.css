@@ -350,3 +350,15 @@ details.more[open] > summary { display: none; }
 .diners .meta { color: var(--muted); font-size: .95rem; margin: 2px 0 6px; }
 .page-banner.photo-schools { margin-bottom: 26px; }
 .page-banner.photo-schools img { aspect-ratio: 1920 / 640; }
+
+/* ---------- Newsletter signup ---------- */
+.signup-card { background: var(--sky); border: 1px solid var(--sky-2); border-radius: var(--radius); padding: 22px 24px; max-width: 720px; margin: 0 auto; }
+.signup-card p { margin: 0 0 6px; }
+.signup-card p[lang="el"] { color: var(--blue-dark); }
+.signup-form { margin: 14px 0 12px; }
+.signup-form label { display: block; font-weight: 600; margin-bottom: 6px; color: var(--blue-dark); }
+.signup-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.signup-row input[type="email"] { flex: 1 1 240px; min-height: 46px; padding: 10px 14px; font-size: 1rem; border: 1px solid var(--line); border-radius: 10px; background: var(--white); color: var(--text); }
+.signup-row button { min-height: 46px; padding: 10px 20px; font-size: 1rem; font-weight: 700; border: 0; border-radius: 10px; background: var(--blue); color: var(--white); cursor: pointer; }
+.signup-row button:hover { background: var(--blue-dark); }
+.signup-note { font-size: .9rem; color: var(--muted); }
