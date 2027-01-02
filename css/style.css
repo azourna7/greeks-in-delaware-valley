@@ -387,3 +387,7 @@ details.more[open] > summary { display: none; }
   .nl-head .issue { justify-content: center; }
   .nl-subscribe { text-align: left; }
 }
+
+/* ---------- Centred signup heading (Contact, About) ---------- */
+.nl-signup .section-title { justify-content: center; text-align: center; }
+.nl-signup .section-title::before { content: ""; flex: 1; height: 2px; background: var(--line); }
