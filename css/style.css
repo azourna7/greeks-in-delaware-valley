@@ -75,8 +75,8 @@ a:hover { color: var(--red); }
 
 /* ---------- Page layout ---------- */
 main { flex: 1 0 auto; width: 100%; max-width: var(--max); margin: 0 auto; padding: 36px 20px 64px; }
-.hero-banner { width: 100%; background: linear-gradient(180deg, var(--sky) 0%, #cfe2f4 100%); }
-.hero-banner img { width: 100%; max-width: 1240px; max-height: 640px; object-fit: contain; margin: 0 auto; }
+.hero-banner { width: 100%; background: #cbdfea; }
+.hero-banner img { display: block; width: 100%; max-width: 1240px; max-height: 640px; object-fit: contain; margin: 0 auto; }
 .page-title { text-align: center; color: var(--blue-dark); font-weight: 800; font-size: clamp(1.8rem, 4.2vw, 2.7rem); margin: 4px 0 22px; line-height: 1.15; letter-spacing: -.01em; }
 .page-banner { border-radius: var(--radius); overflow: hidden; margin: 0 0 26px; box-shadow: 0 10px 30px rgba(18,56,107,.12); }
 .subtitle { text-align: center; font-weight: 600; font-size: clamp(1.15rem, 2.8vw, 1.45rem); color: var(--text); margin: 0 0 18px; line-height: 1.35; }
