@@ -12,6 +12,7 @@
     { page: "professionals", href: "professionals.html", label: "Professionals", sub: [
       { page: "medical", href: "professionals.html#medical", label: "Medical", el: "Υγεία" },
       { page: "dentists", href: "professionals.html#dentists", label: "Dentists & Orthodontists", el: "Οδοντίατροι & Ορθοδοντικοί" },
+      { page: "pharmacies", href: "professionals.html#pharmacies", label: "Pharmacies", el: "Φαρμακεία" },
       { page: "law", href: "professionals.html#law", label: "Law", el: "Νομικοί" },
       { page: "accountants", href: "professionals.html#accountants", label: "Accountants", el: "Λογιστές" },
       { page: "insurance", href: "professionals.html#insurance", label: "Insurance & Financial", el: "Ασφάλειες" },
